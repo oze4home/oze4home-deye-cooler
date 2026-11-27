@@ -15,8 +15,8 @@ Znajdziesz tu:
 ## 🔗 Linki społeczności OZE4HOME
 - 🎥 **YouTube:** [WIND & PV ENERGY TECH – OZE4HOME](https://youtube.com/@OZE4HOME)  
 - 🎵 **TikTok:** [@oze4home](https://www.tiktok.com/@oze4home)  
-- 💬 **Facebook Forum:** *(tu wstaw link do swojej grupy/forum na FB)*
-
+- 💬 **Facebook Forum:
+https://www.facebook.com/share/g/1G4ZPmM14q/
 ---
 
 ## 📥 Jak korzystać z repozytorium
@@ -57,7 +57,7 @@ Here you will find:
 ### 🔗 Official Links
 - 🎥 **YouTube:** [WIND & PV ENERGY TECH – OZE4HOME](https://youtube.com/@OZE4HOME)  
 - 🎵 **TikTok:** [@oze4home](https://www.tiktok.com/@oze4home)  
-- 💬 **Facebook Forum:** *(add your link here)*
+- 💬 **Facebook Forum: https://www.facebook.com/share/g/1G4ZPmM14q/
 
 ---
 
