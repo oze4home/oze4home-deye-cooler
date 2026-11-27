@@ -13,7 +13,7 @@ Znajdziesz tu:
 ---
 
 ## 🔗 Linki społeczności OZE4HOME
--  **STRONA WWW** (www.oze4home.pl)
+-  **STRONA WWW** www.oze4home.pl
 - 🎥 **YouTube:** [WIND & PV ENERGY TECH – OZE4HOME](https://youtube.com/@OZE4HOME)  
 - 🎵 **TikTok:** [@oze4home](https://www.tiktok.com/@oze4home)  
 - 💬 **Facebook Forum:
