@@ -1,5 +1,15 @@
 # 🌱 OZE4HOME – Projekty Home Assistant / ESPHome / Arduino
 
+## Projekty
+
+| Projekt | Co znajdziesz w środku | Instalacja |
+|---|---|---|
+| [Sterownik ogrzewania podłogowego](Ogrzewanie/) | 16 wyjść, połączenia pin po pinie, termostaty i Home Assistant | [Web Flasher](https://www.oze4home.pl/ogrzewanie#projectInstaller) |
+| [MeteOze4Home](MeteOze4Home/) | Odbiornik stacji pogodowych, dobór płytki i pierwsze pomiary | [Web Flasher](https://www.oze4home.pl/meteoze4home#projectInstaller) |
+| [Deye Controller](YAML/ESP8266-projects/deye-cooling-system/) | Sterowanie wentylatorami falownika | [Instrukcja](YAML/ESP8266-projects/deye-cooling-system/README) |
+
+Ogrzewanie i MeteOze4Home zawierają tu wyłącznie dokumentację. Instalację przez USB uruchomisz po zalogowaniu na stronie OZE4HOME.
+
 Materiał na Youtube: https://youtu.be/y7c3QlNg6KM?si=hXXTnhf1oBnGjrr1
 
 
@@ -40,7 +50,7 @@ Używasz go na własne ryzyko i musisz uzupełnić dane konfiguracyjne (np. SSID
 ---
 
 ## 📜 Licencja
-Cała zawartość tego repozytorium jest objęta licencją [MIT](LICENSE) z dodatkowymi ograniczeniami dotyczącymi użycia komercyjnego (opisanymi na początku pliku LICENSE).
+[Ogrzewanie](Ogrzewanie/LICENCJA.md) i [MeteOze4Home](MeteOze4Home/LICENCJA.md) mają osobne licencje na użytek prywatny i niekomercyjną edukację. Pozostałe materiały podlegają [dotychczasowym warunkom](LICENSE).
 
 ---
 
@@ -82,4 +92,5 @@ You use it at your own risk and must fill in required data (SSID, Wi-Fi password
 ---
 
 ### 📜 License
-All contents of this repository are licensed under the [MIT License](LICENSE) with additional restrictions regarding commercial use.
+[Ogrzewanie](Ogrzewanie/LICENCJA.md) and [MeteOze4Home](MeteOze4Home/LICENCJA.md) have separate private and non-commercial educational use terms. The [existing terms](LICENSE) apply to the remaining materials.
+
